@@ -1,0 +1,8 @@
+minikube start
+kubectl apply -f deployment.yaml
+kubectl apply -f service.yaml
+kubectl get pods
+kubectl get svc
+kubectl scale deployment nginx-deployment --replicas=3
+kubectl describe pods
+minikube stop
